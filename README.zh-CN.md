@@ -1,4 +1,43 @@
 <!-- skill-i18n:start -->
+
+<!-- product-guide:20261209:start -->
+
+## 如何选择此工作流
+
+### `amazon-product-research-suite`
+
+面向产品负责人：比单点选品或利润工具多用统一证据及交接契约串联调研、研发、供应与经济测算。
+
+**案例结果及限制.** 磁吸手机支架合成案例：24 个相关竞品、证据与试验、报价假设和首单经济测算串联多阶段，不是已验证上市项目。
+
+[正式 Skill 入口](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-research-suite/SKILL.md) · [英文案例](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/en.html) · [中文案例](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-product-differentiation-rd`
+
+面向设计团队：比泛创意列表多建立证据、设计机制、验证与终止门槛的对应。
+
+**案例结果及限制.** 同一磁吸支架合成案例中的模块阶段：证据→差异机制→试验与终止门槛；不是独立模块专例或已证实产品优势。
+
+[正式 Skill 入口](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-differentiation-rd/SKILL.md) · [英文案例](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [中文案例](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-supplier-feasibility`
+
+面向采购团队：比最低价排序多核对工艺、MOQ、质量、交期证据并形成样品门槛。
+
+**案例结果及限制.** 同一磁吸支架合成案例的模块阶段：报价与工艺假设→供应商问题及样品门槛；不保证供应商或量产就绪。
+
+[正式 Skill 入口](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-supplier-feasibility/SKILL.md) · [英文案例](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [中文案例](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-unit-economics-cashflow`
+
+面向投资决策：比只看毛利多联动贡献利润、广告盈亏平衡和首单现金需求。
+
+**案例结果及限制.** 同一磁吸支架合成案例的模块阶段：成本及广告假设→贡献、盈亏平衡与现金情景；预测不是已实现利润。
+
+[正式 Skill 入口](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-unit-economics-cashflow/SKILL.md) · [英文案例](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/unit-economics-quick-case.html) · [中文案例](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ### 完整规范

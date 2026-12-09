@@ -1,5 +1,44 @@
 # Amazon-Produktrecherche-Suite
 
+<!-- product-guide:20261209:start -->
+
+## Wann dieser Workflow passt
+
+### `amazon-product-research-suite`
+
+Für Produktverantwortliche: Gemeinsame Evidenz- und Übergabeverträge verbinden Forschung, Entwicklung, Beschaffung und Wirtschaftlichkeit über Einzeltools hinaus.
+
+**Fallergebnis und Grenzen.** Synthetischer magnetischer Handyhalter: 24 relevante Wettbewerber, Belege, Tests, Angebotsannahmen und Erstbestellkalkulation; kein validierter Marktstart.
+
+[Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-research-suite/SKILL.md) · [Fall auf Englisch](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/en.html) · [Fall auf Chinesisch](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-product-differentiation-rd`
+
+Für Designteams: Evidenz wird mit Gestaltungsmechanismen, Tests und Abbruchkriterien verbunden, über eine Ideenliste hinaus.
+
+**Fallergebnis und Grenzen.** Modulphase desselben synthetischen Halterfalls: Evidenz → Mechanismus → Tests und Abbruchkriterien; kein eigenständiger Fall oder belegter Produktvorteil.
+
+[Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-differentiation-rd/SKILL.md) · [Fall auf Englisch](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [Fall auf Chinesisch](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-supplier-feasibility`
+
+Für Einkaufsteams: Angebote, Verfahren, MOQ, Qualität und Lieferbelege führen zu Musterprüfungen statt nur zum Preisranking.
+
+**Fallergebnis und Grenzen.** Modulphase im synthetischen Halterfall: Angebots- und Prozessannahmen → Lieferantenfragen und Musterkriterien; keine Lieferanten- oder Serienreifegarantie.
+
+[Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-supplier-feasibility/SKILL.md) · [Fall auf Englisch](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [Fall auf Chinesisch](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-unit-economics-cashflow`
+
+Für Investitionsentscheidungen: Deckungsbeitrag, Werbe-Break-even und anfänglicher Kapitalbedarf werden gemeinsam statt nur als Bruttomarge betrachtet.
+
+**Fallergebnis und Grenzen.** Modulphase im synthetischen Halterfall: Kosten- und Werbeannahmen → Deckungsbeitrag, Break-even und Cash-Szenarien; Prognosen sind keine realisierten Gewinne.
+
+[Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-unit-economics-cashflow/SKILL.md) · [Fall auf Englisch](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/unit-economics-quick-case.html) · [Fall auf Chinesisch](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Die ausdrücklich gewünschte Ausgabesprache verwenden, sonst der Sprache der Anfrage folgen. Befehle, Skill-IDs, JSON-Schlüssel, Enumerationswerte, Einheiten und Originalzitate unverändert lassen. Übersetzungen kennzeichnen. Land, Währung und Rechtsordnung nicht aus der Sprache ableiten. Relevante Detailreferenzen lesen und sämtliche bestehenden Prüfungen und Berechtigungsgrenzen einhalten.

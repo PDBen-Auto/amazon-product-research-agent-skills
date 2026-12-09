@@ -1,5 +1,44 @@
 # Amazon 商品調査スイート
 
+<!-- product-guide:20261209:start -->
+
+## このワークフローを選ぶ理由
+
+### `amazon-product-research-suite`
+
+製品責任者向け。単独の選品・利益計算に加え、共通の根拠・引継ぎ契約で調査、設計、調達、採算をつなぎます。
+
+**事例の結果と制約.** 磁気スマホホルダーの合成例：関連24製品、根拠と試験、見積仮定、初回発注採算を接続。発売検証済みではありません。
+
+[正式な Skill 入口](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-research-suite/SKILL.md) · [英語の事例](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/en.html) · [中国語の事例](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-product-differentiation-rd`
+
+設計チーム向け。アイデア一覧に加え、根拠を設計原理、試験、中止条件へ結び付けます。
+
+**事例の結果と制約.** 同じ合成ホルダー事例の一工程：根拠→差別化機構→試験と中止条件。独立事例や実証済み優位性ではありません。
+
+[正式な Skill 入口](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-differentiation-rd/SKILL.md) · [英語の事例](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [中国語の事例](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-supplier-feasibility`
+
+調達チーム向け。最安値の順位に加え、工程・MOQ・品質・納期の根拠を試作判定へつなげます。
+
+**事例の結果と制約.** 同じ合成ホルダー事例の工程：見積・製法仮定→仕入先への質問と試作条件。供給元や量産準備の保証はありません。
+
+[正式な Skill 入口](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-supplier-feasibility/SKILL.md) · [英語の事例](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [中国語の事例](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-unit-economics-cashflow`
+
+投資判断向け。粗利だけでなく、貢献利益、広告の損益分岐点、初期資金を連動させます。
+
+**事例の結果と制約.** 同じ合成ホルダー事例の工程：費用・広告仮定→貢献利益、損益分岐点、資金シナリオ。予測は実現利益ではありません。
+
+[正式な Skill 入口](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-unit-economics-cashflow/SKILL.md) · [英語の事例](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/unit-economics-quick-case.html) · [中国語の事例](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ユーザーが明示した言語で出力し、指定がなければ依頼文の言語に従います。コマンド、スキル ID、JSON キー、列挙値、単位、引用原文は保持します。翻訳と原文を分け、言語から国・通貨・法域を推定しません。詳細仕様の該当資料を読み、既存の検証と権限確認を適用します。

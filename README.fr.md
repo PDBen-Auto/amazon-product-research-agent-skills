@@ -1,5 +1,44 @@
 # Suite de recherche produit Amazon
 
+<!-- product-guide:20261209:start -->
+
+## Choisir ce workflow
+
+### `amazon-product-research-suite`
+
+Pour les responsables produit : des contrats communs de preuve et de transmission relient recherche, conception, approvisionnement et économie.
+
+**Résultat du cas et limites.** Support magnétique fictif : 24 concurrents pertinents, preuves, essais, hypothèses de devis et première commande ; lancement non validé.
+
+[Entrée officielle du Skill](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-research-suite/SKILL.md) · [Cas en anglais](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/en.html) · [Cas en chinois](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-product-differentiation-rd`
+
+Pour la conception : relier preuves, mécanismes, essais et critères d’arrêt, au-delà d’une liste d’idées.
+
+**Résultat du cas et limites.** Étape du même cas fictif : preuves → mécanisme distinct → essais et arrêt ; ni cas autonome ni avantage produit prouvé.
+
+[Entrée officielle du Skill](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-differentiation-rd/SKILL.md) · [Cas en anglais](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [Cas en chinois](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-supplier-feasibility`
+
+Pour les achats : relier devis, procédés, MOQ, qualité et délais aux critères d’échantillonnage, au-delà du prix.
+
+**Résultat du cas et limites.** Étape du support fictif : devis et procédés supposés → questions fournisseurs et essais ; aucune garantie de fournisseur ou de production.
+
+[Entrée officielle du Skill](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-supplier-feasibility/SKILL.md) · [Cas en anglais](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [Cas en chinois](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-unit-economics-cashflow`
+
+Pour l’investissement : modéliser ensemble contribution, seuil publicitaire et trésorerie initiale, au-delà de la marge brute.
+
+**Résultat du cas et limites.** Étape du support fictif : coûts et publicité supposés → contribution, seuil et trésorerie ; prévisions, pas bénéfices réalisés.
+
+[Entrée officielle du Skill](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-unit-economics-cashflow/SKILL.md) · [Cas en anglais](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/unit-economics-quick-case.html) · [Cas en chinois](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Utiliser la langue explicitement demandée, sinon celle de la demande. Conserver les commandes, identifiants de Skill, clés JSON, valeurs d’énumération, unités et citations originales. Distinguer traduction et original. Ne déduire ni pays, ni devise, ni juridiction de la langue. Lire les références détaillées utiles et maintenir tous les contrôles et autorisations existants.

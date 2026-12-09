@@ -1,4 +1,43 @@
 <!-- skill-i18n:start -->
+
+<!-- product-guide:20261209:start -->
+
+## Choose this workflow
+
+### `amazon-product-research-suite`
+
+For product leads: use shared evidence and handoff contracts across research, design, sourcing and economics, beyond isolated selection or profit tools.
+
+**Worked result and limits.** Synthetic magnetic phone-mount case: 24 relevant competitors, evidence and tests, quote assumptions and first-order economics connect multiple stages; not a validated launch.
+
+[Formal Skill entry](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-research-suite/SKILL.md) · [English case](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/en.html) · [Chinese case](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-product-differentiation-rd`
+
+For designers: link evidence to design mechanisms, tests and kill gates, beyond an unranked idea list.
+
+**Worked result and limits.** Module stage within the same synthetic magnetic phone-mount case: evidence → differentiated mechanism → tests and kill gates; no standalone module case or proven product advantage.
+
+[Formal Skill entry](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-differentiation-rd/SKILL.md) · [English case](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [Chinese case](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-supplier-feasibility`
+
+For sourcing teams: connect quote, process, MOQ, quality and delivery evidence to sample gates, beyond lowest-price ranking.
+
+**Worked result and limits.** Module stage within the synthetic magnetic phone-mount case: quote and process assumptions → supplier questions and sample gates; no supplier or production-readiness guarantee.
+
+[Formal Skill entry](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-supplier-feasibility/SKILL.md) · [English case](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [Chinese case](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-unit-economics-cashflow`
+
+For investment decisions: model contribution, advertising breakeven and initial cash together, beyond gross margin alone.
+
+**Worked result and limits.** Module stage within the synthetic magnetic phone-mount case: cost and advertising assumptions → contribution, breakeven and cash scenarios; forecasts are not realized profit.
+
+[Formal Skill entry](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-unit-economics-cashflow/SKILL.md) · [English case](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/unit-economics-quick-case.html) · [Chinese case](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ### Complete specification

@@ -1,5 +1,44 @@
 # Suite de investigación de productos Amazon
 
+<!-- product-guide:20261209:start -->
+
+## Cuándo elegir este flujo
+
+### `amazon-product-research-suite`
+
+Para responsables de producto: contratos comunes de evidencia y entrega conectan investigación, diseño, suministro y economía, más allá de herramientas aisladas.
+
+**Resultado y límites del caso.** Soporte magnético sintético: 24 competidores relevantes, pruebas, supuestos de cotización y primera compra; no es un lanzamiento validado.
+
+[Entrada oficial del Skill](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-research-suite/SKILL.md) · [Caso en inglés](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/en.html) · [Caso en chino](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-product-differentiation-rd`
+
+Para diseño: conecta evidencias, mecanismos, pruebas y criterios de descarte, más allá de una lista de ideas.
+
+**Resultado y límites del caso.** Etapa del mismo caso sintético: evidencia → mecanismo diferente → pruebas y descarte; no es un caso independiente ni una ventaja probada.
+
+[Entrada oficial del Skill](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-differentiation-rd/SKILL.md) · [Caso en inglés](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [Caso en chino](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-supplier-feasibility`
+
+Para compras: conecta cotizaciones, proceso, MOQ, calidad y plazos con criterios de muestras, más allá del menor precio.
+
+**Resultado y límites del caso.** Etapa del soporte sintético: supuestos de precio y proceso → preguntas y muestras; sin garantía de proveedor o producción.
+
+[Entrada oficial del Skill](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-supplier-feasibility/SKILL.md) · [Caso en inglés](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [Caso en chino](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-unit-economics-cashflow`
+
+Para inversión: modela contribución, equilibrio publicitario y efectivo inicial, además del margen bruto.
+
+**Resultado y límites del caso.** Etapa del soporte sintético: supuestos de costos y publicidad → contribución, equilibrio y caja; previsiones, no beneficios realizados.
+
+[Entrada oficial del Skill](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-unit-economics-cashflow/SKILL.md) · [Caso en inglés](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/unit-economics-quick-case.html) · [Caso en chino](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Usa el idioma solicitado expresamente; si no se indica, sigue el de la petición. Conserva comandos, identificadores, claves JSON, valores enumerados, unidades y citas originales. Separa traducciones y originales. No deduzcas país, moneda ni jurisdicción por el idioma. Lee las referencias detalladas pertinentes y conserva todos los controles y permisos existentes.

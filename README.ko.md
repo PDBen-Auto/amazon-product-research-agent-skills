@@ -1,5 +1,44 @@
 # Amazon 상품 조사 스위트
 
+<!-- product-guide:20261209:start -->
+
+## 워크플로 선택 기준
+
+### `amazon-product-research-suite`
+
+제품 책임자를 위해 개별 선정·수익 도구에 공통 근거와 인계 계약을 더해 조사, 설계, 조달, 경제성을 연결합니다.
+
+**사례 결과와 제한.** 자석 휴대폰 거치대 합성 사례: 관련 경쟁품 24개, 근거·시험, 견적 가정, 첫 주문 경제성을 연결하며 검증된 출시가 아닙니다.
+
+[공식 Skill 경로](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-research-suite/SKILL.md) · [영어 사례](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/en.html) · [중국어 사례](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-product-differentiation-rd`
+
+설계 팀을 위해 아이디어 목록에 근거, 설계 원리, 시험, 중단 기준의 연결을 더합니다.
+
+**사례 결과와 제한.** 동일 합성 거치대 사례의 단계: 근거→차별화 원리→시험·중단 기준. 독립 모듈 사례나 검증된 우위가 아닙니다.
+
+[공식 Skill 경로](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-product-differentiation-rd/SKILL.md) · [영어 사례](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [중국어 사례](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-supplier-feasibility`
+
+조달 팀을 위해 최저가 순위에 공정, MOQ, 품질, 납기 근거와 샘플 판정 기준을 더합니다.
+
+**사례 결과와 제한.** 동일 합성 거치대 사례의 단계: 견적·공정 가정→공급업체 질문·샘플 기준. 공급업체나 양산 준비를 보증하지 않습니다.
+
+[공식 Skill 경로](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-supplier-feasibility/SKILL.md) · [영어 사례](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/decision-report.html) · [중국어 사례](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+### `amazon-unit-economics-cashflow`
+
+투자 판단을 위해 매출총이익에 공헌이익, 광고 손익분기점, 초기 현금 수요를 연결합니다.
+
+**사례 결과와 제한.** 동일 합성 거치대 사례의 단계: 비용·광고 가정→공헌이익, 손익분기점, 현금 시나리오. 예측은 실현 이익이 아닙니다.
+
+[공식 Skill 경로](https://github.com/PDBen-Auto/amazon-product-research-agent-skills/blob/main/skills/amazon-unit-economics-cashflow/SKILL.md) · [영어 사례](https://pdben-auto.github.io/amazon-product-research-agent-skills/examples/magnetic-car-phone-mount/unit-economics-quick-case.html) · [중국어 사례](https://pdben-auto.github.io/skillhub-cases/amazon-product-research/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 사용자가 명시한 출력 언어를 따르고, 지정이 없으면 요청 언어를 따릅니다. 명령, 스킬 ID, JSON 키, 열거값, 단위와 원문 인용은 유지합니다. 번역과 원문을 구분하고 언어로 국가, 통화, 관할을 추정하지 않습니다. 전체 명세의 관련 자료를 읽고 기존 검증과 권한 조건을 적용합니다.
